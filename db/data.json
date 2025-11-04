@@ -1,0 +1,36 @@
+{
+  "jobs": [
+    {
+      "id": 1,
+      "title": "Leaking tap repair",
+      "description": "Fix leaking kitchen tap",
+      "price": 300,
+      "workerId": 101
+    },
+    {
+      "id": 2,
+      "title": "Light fitting replacement",
+      "description": "Replace ceiling light",
+      "price": 250,
+      "workerId": 102
+    }
+  ],
+  "workers": [
+    {
+      "id": 101,
+      "name": "John, Plumber",
+      "phone": "+264811234567",
+      "services": [
+        "plumbing"
+      ]
+    },
+    {
+      "id": 102,
+      "name": "Mary, Electrician",
+      "phone": "+264811234568",
+      "services": [
+        "electrical"
+      ]
+    }
+  ]
+}
